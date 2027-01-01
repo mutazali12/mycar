@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — MyCar</title>
+  <meta name="description" content="سياسة الخصوصية لتطبيق ماي كار (MyCar) الخاص بتشخيص أعطال السيارات عبر ELM327." />
+  <style>
+    :root {
+      --bg-top: #070b14;
+      --bg-bottom: #0f172a;
+      --card: rgba(19, 29, 49, 0.92);
+      --border: rgba(255, 255, 255, 0.1);
+      --amber: #f59e0b;
+      --cyan: #22d3ee;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at 80% 10%, rgba(34, 211, 238, 0.12), transparent 35%),
+                  linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+      min-height: 100vh;
+      line-height: 1.8;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .back-link {
+      color: var(--cyan);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .date-tag {
+      color: var(--amber);
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 4.5vw, 36px);
+      font-weight: 800;
+    }
+
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 19px;
+      color: var(--cyan);
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 0;
+      padding-right: 20px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    .phone {
+      direction: ltr;
+      display: inline-block;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <article class="card">
+      <div class="top-bar">
+        <a class="back-link" href="./index.html">← العودة إلى صفحة التطبيق</a>
+        <span class="date-tag">آخر تحديث: يناير 2027</span>
+      </div>
+
+      <h1>سياسة الخصوصية — تطبيق MyCar</h1>
+      <p>
+        يحترم تطبيق <strong>ماي كار (MyCar)</strong> خصوصية المستخدمين ويوضح في هذه الوثيقة كيفية تعامل التطبيق مع الأذونات والبيانات أثناء تشخيص المركبات عبر قطعة <strong>ELM327</strong>.
+      </p>
+
+      <h2>1. البيانات التي يعالجها التطبيق</h2>
+      <ul>
+        <li><strong>بيانات التشخيص المحلية:</strong> قراءات OBD-II مثل أكواد الأعطال (DTC)، البيانات الحية (RPM، الحرارة، السرعة، الجهد، MAF، الوقود)، ورقم الشاسي (VIN) تُعرض محلياً على جهاز المستخدم ولا يتم رفعها تلقائياً إلى خوادمنا.</li>
+        <li><strong>تفضيلات الاستخدام:</strong> يُحفظ محلياً عبر <code>SharedPreferences</code> ما إذا كان المستخدم قد اطّلع على شاشة الترحيب والإرشادات.</li>
+      </ul>
+
+      <h2>2. الأذونات والاتصال</h2>
+      <ul>
+        <li><strong>البلوتوث (Bluetooth / BLUETOOTH_CONNECT / BLUETOOTH_SCAN):</strong> يُستخدم حصراً للاتصال بقطع ELM327 المقترنة في السيارة.</li>
+        <li><strong>الواي فاي والشبكة (Wi-Fi / Internet):</strong> يُستخدم للاتصال بقطع ELM327 العاملة عبر TCP/IP أو لفتح صفحة التطبيق والتحديثات وروابط التواصل الخارجية عند ضغط المستخدم عليها.</li>
+      </ul>
+
+      <h2>3. الروابط الخارجية وطلب الأجهزة</h2>
+      <p>
+        قد يحتوي التطبيق أو موقعه على روابط لفتح واتساب للتواصل مع المطور أو لطلب أجهزة الفحص. عند الانتقال إلى تطبيقات أو مواقع خارجية، تخضع بياناتك لسياسات الخصوصية الخاصة بتلك الجهات.
+      </p>
+
+      <h2>4. الأمان والاحتفاظ بالبيانات</h2>
+      <p>
+        لا يقوم التطبيق ببيع بيانات المستخدمين أو تأجيرها لأي طرف ثالث. ويمكن للمستخدم مسح بيانات التطبيق المحلية في أي وقت من إعدادات نظام أندرويد.
+      </p>
+
+      <h2>5. التواصل مع المطور</h2>
+      <p>
+        لأي استفسار يتعلق بالخصوصية أو الدعم الفني:<br />
+        المطور: <strong>معتز علي</strong><br />
+        واتساب: <span class="phone">+249912500618</span><br />
+        صفحة التطبيق: <a class="back-link" href="https://mutazali12.github.io/mycar/">https://mutazali12.github.io/mycar/</a>
+      </p>
+    </article>
+
+    <footer>
+      MyCar Privacy Policy • https://mutazali12.github.io/mycar/privacy.html
+    </footer>
+  </div>
+</body>
+</html>
